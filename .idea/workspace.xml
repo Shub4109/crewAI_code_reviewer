@@ -4,23 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="919593c7-64c7-487f-b38c-c69ca0afc032" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/crewAI_code_reviewer.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agents/reviewer_agent.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/crew/crew_setup.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/dags/my_etl_dag.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/queries/my_query.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sanity.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tasks/review_task.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_basic.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/reporter.py" afterDir="false" />
-    </list>
+    <list default="true" id="919593c7-64c7-487f-b38c-c69ca0afc032" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
